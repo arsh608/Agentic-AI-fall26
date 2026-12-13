@@ -8,7 +8,7 @@
 
 | Path | Description |
 |---|---|
-| `Agentic_AI_Class_Activities_Solutions_23K-0078.pdf` | Typed, step-by-step solutions of Class Activities 1–4 |
+| `Question_1.pdf` | Typed, step-by-step solutions of Class Activities 1–4 |
 | `Q2_Class_Activity_Notebooks/` | Code for each class activity (Question 2) |
 | `Q3_Market_Monitoring/` | Agentic AI-based Local Market Monitoring System (Question 3) |
 
